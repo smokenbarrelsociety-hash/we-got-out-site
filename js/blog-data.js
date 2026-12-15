@@ -1,5 +1,72 @@
 const POSTS = [
 {
+  "id": "when-discouragement-became-a-sin",
+  "title": "When Discouragement Became a Sin",
+  "subtitle": "What happens when you pray on Monday and still hurt on Tuesday?",
+  "date": "2026-12-15",
+  "tags": [
+    "Spiritual Abuse",
+    "Sermon Analysis",
+    "Recovery"
+  ],
+  "excerpt": "A ladies’ meeting lesson told women to take their despair to God. Then it told them what to believe about themselves if the despair stayed.",
+  "body": [
+    "Imagine you tell a friend at church that something happened on Sunday that hurt you. She asks if you’ve prayed about it.",
+    "You have. You prayed on the drive home. You prayed again Monday night. Now it’s Tuesday, and you’re sitting across from her because you could really use somebody to talk to.",
+    "How much of the story would you tell her if you knew she believed discouragement was a sin?",
+    {
+      "type": "heading",
+      "text": "What the women were taught"
+    },
+    "We’ve spent a lot of time looking at what came from the pulpit. Some of the teaching worth going back to happened in rooms where many of us never sat.",
+    "On July 27, 2021, the pastor’s wife at our former church taught a ladies’ meeting lesson called “Victory Over Discouragement.” Reading through the transcript, we kept coming back to the distance between two things she told the women.",
+    "Early on, she gives them words to pray. “Lord, I’m in despair.”",
+    "Later, she tells them, “At the root of discouragement is pride.”",
+    "Think about what it takes to say that first sentence out loud. Then think about how hard it might be to say it a second time after hearing the other one.",
+    "She acknowledges that everyone gets discouraged. She urges the women to ask for help quickly, remember times God has been faithful and tell him exactly how they feel. Many of us have found comfort in doing those things.",
+    "She also tells them that discouragement is the opposite of faith, that it opens the door to disbelief and rebellion, and that the deeper problem lies in their spiritual response to their circumstances.",
+    "At times she speaks of giving in to discouragement. That distinction deserves a fair hearing. We all make choices about how we respond when we hurt. But in her own example, a person says something happened that made them very sad and discouraged. That’s the example she uses to explain why discouragement is a serious sin.",
+    "So where, exactly, did that person go wrong?",
+    {
+      "type": "heading",
+      "text": "Read one verse further"
+    },
+    "The main passage for the lesson is Psalm 42:11. The writer asks why his soul is cast down and reminds himself to hope in God. The teacher takes that question as evidence that he knew he shouldn’t feel that way.",
+    "Something happens earlier in the same psalm that’s easy to miss if you start at the last verse.",
+    "In verse 5, the writer has already told himself to hope in God. Here’s what he says in verse 6.",
+    "“My soul is cast down within me; therefore I remember you” (Psalm 42:6, ESV).",
+    "He’s still hurting. He remembers God while he’s hurting. A few verses later, he calls God his rock and asks why God has forgotten him. He talks about what his enemies keep saying to him and how deeply their words cut.",
+    "If someone had handed us that prayer without a chapter and verse attached, would we have recognized it as faith? Or would we have started correcting the person who prayed it?",
+    {
+      "type": "heading",
+      "text": "The part of David’s story we needed"
+    },
+    "The lesson closes with David strengthening himself in the Lord in 1 Samuel 30:6. The teacher mentions there’s some background she won’t go into that evening.",
+    "David and his men have come home to find their town burned and their families taken captive. Two verses before David strengthens himself in God, he and his men weep until they physically can’t weep anymore.",
+    "Afterward, David asks God what to do. Then he goes after the people who took their families.",
+    "All of that belongs in the story. Especially for the woman who came to a meeting wondering whether she was allowed to do something about the circumstances that were breaking her heart.",
+    {
+      "type": "heading",
+      "text": "When the person who hurt you goes to your church"
+    },
+    "Go back to that conversation on Tuesday. Suppose what happened on Sunday was that someone in leadership took something you’d shared in confidence and used it as a sermon illustration. Enough details slipped out that people knew who he meant.",
+    "That’s an illustration. The lesson itself never tells women to stay quiet about misconduct. What it does give them is a long list of questions to ask about their own hearts and very little help deciding what to do about someone else’s conduct.",
+    "By the time you work up the courage to tell your friend, you may have spent two days trying to figure out whether you’re proud, whether you’ve trusted God enough and whether you’ve let your disappointment turn into sin.",
+    "Meanwhile, who’s asking why that man felt free to tell your story?",
+    "That’s one way a church can teach people to keep quiet without ever having to say the words. You can get so busy examining your response that you never get around to examining what you were responding to.",
+    {
+      "type": "heading",
+      "text": "What the rest of us owe each other"
+    },
+    "The lesson quotes Romans 12:12, where Paul encourages believers to rejoice in hope, be patient in trouble and keep praying. Three verses later, the rest of us have an assignment too.",
+    "“Weep with those who weep” (Romans 12:15, ESV).",
+    "In 2 Corinthians 7:5–7, Paul writes about facing conflict around him and fear within. He even tells us how God comforted him. Titus showed up.",
+    "We think about that friend sitting across the table on Tuesday. She could put down her coffee and say, “I’m glad you told me. What happened?”",
+    "And if you tell her you’ve already prayed about it, she can stay right there and listen.",
+    "Maybe that’s part of how your prayer gets answered."
+  ]
+},
+{
   "id": "when-forgiveness-becomes-a-demand-for-access",
   "title": "When Forgiveness Becomes a Demand for Access",
   "subtitle": "How forgiveness gets redefined as restored trust, silence, and submission",
